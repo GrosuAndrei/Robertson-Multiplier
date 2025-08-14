@@ -1,0 +1,15 @@
+
+
+	Idle: if start='0' then go to Idle
+	Input_M: M <- Inbus   ................{c0}
+	Input_Q: Q <= Inbus   ................{c1}
+	Test1: if Q[0] ='0' go to Rshift_A
+	Add: A <- A + M       ................{c2}
+	Rshift: A>>1 Q>>1     ................{c3}
+		count+1 
+		if not count7 go to Test1
+	Test2: if Q[0] ='0' go to Shift_Aritm_A
+	Correct: A <- A - M   ................{c2,c4}
+	Shift_Aritm: A>>1 Q>>1................{c3}
+	Output_A: A -> Outbus ................{c5}
+	Output_Q: Q -> Outbus ................{c6}
